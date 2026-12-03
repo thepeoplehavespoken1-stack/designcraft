@@ -15,5 +15,5 @@ Change the words: ./effectcraft-cli exec layer.setText --params '{"layer":53,"te
 
 ## effectcraft/craft-bundle.tar.xz (the studio's copy)
 One folder `craft/`: `effectcraft-cli` (a small starter script), `effectcraft-cli.bin`, `lib/` (the system library it was built against, so it runs on older Linux such as Debian 12), `tpl/` (24 title templates: 6 looks x TPHS/WWW x tall/wide, plus manifest.json), VERSION.
-sha256: 78b89846b1cb2aac938eb1fda8ec85ec0cc03f886fda6a64d4047b108aeade3a
+sha256: f09fa61a32f21eae54a5c9c5bac87830d860f8be286618d0f2faeddb8d012662
 The templates are made by effectcraft/src/mk_craft.py.

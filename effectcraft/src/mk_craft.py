@@ -25,7 +25,7 @@ def key(layer, path, t, v):
 def build(ch, shape, v):
     W, H = SHAPES[shape]
     p = PAL[ch]
-    cx, cy = W / 2.0, H * (0.17 if shape == "9x16" else 0.16)
+    cx, cy = W / 2.0, H * (0.105 if shape == "9x16" else 0.13)
     bw, bh = (W * 0.86, H * 0.105) if shape == "9x16" else (W * 0.62, H * 0.17)
     size = round(bh * 0.52)
     path = os.path.join(OUT, "%s_%s_%d.ecproj" % (ch, shape, v))
